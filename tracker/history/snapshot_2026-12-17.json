@@ -1,0 +1,792 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "src": "github",
+   "title": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "stars": 19055,
+   "lang": "Python",
+   "created": "2026-12-15",
+   "is_new": false,
+   "star_delta": 7046
+  },
+  {
+   "src": "github",
+   "title": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "desc": "Game-Anything: Play Games. Learn Anything",
+   "stars": 8046,
+   "lang": "JavaScript",
+   "created": "2026-12-06",
+   "is_new": false,
+   "star_delta": 107
+  },
+  {
+   "src": "github",
+   "title": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "stars": 7169,
+   "lang": "Python",
+   "created": "2026-12-10",
+   "is_new": false,
+   "star_delta": 102
+  },
+  {
+   "src": "github",
+   "title": "Covex-Code/covex-neuron",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "stars": 3471,
+   "lang": "Python",
+   "created": "2026-12-05",
+   "is_new": false,
+   "star_delta": -4
+  },
+  {
+   "src": "github",
+   "title": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "stars": 3162,
+   "lang": "Rust",
+   "created": "2026-12-07",
+   "is_new": false,
+   "star_delta": 48
+  },
+  {
+   "src": "github",
+   "title": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "desc": "An Agent Skill for making pixel art games and animations",
+   "stars": 3096,
+   "lang": "JavaScript",
+   "created": "2026-12-04",
+   "is_new": false,
+   "star_delta": 28
+  },
+  {
+   "src": "github",
+   "title": "erkamyaman/sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "stars": 2041,
+   "lang": "Rust",
+   "created": "2026-12-08",
+   "is_new": false,
+   "star_delta": 136
+  },
+  {
+   "src": "github",
+   "title": "datawhalechina/how-agentic",
+   "url": "https://github.com/datawhalechina/how-agentic",
+   "desc": "📚 《从零开始设计智能体》",
+   "stars": 1836,
+   "lang": "Python",
+   "created": "2026-12-04",
+   "is_new": false,
+   "star_delta": 21
+  },
+  {
+   "src": "github",
+   "title": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "stars": 1477,
+   "lang": "TypeScript",
+   "created": "2026-12-10",
+   "is_new": false,
+   "star_delta": 415
+  },
+  {
+   "src": "github",
+   "title": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "desc": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
+   "stars": 1397,
+   "lang": "Python",
+   "created": "2026-12-04",
+   "is_new": false,
+   "star_delta": 29
+  },
+  {
+   "src": "github",
+   "title": "mikutyan4/P-Accept",
+   "url": "https://github.com/mikutyan4/P-Accept",
+   "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Code",
+   "stars": 1245,
+   "lang": "Python",
+   "created": "2026-12-08",
+   "is_new": false,
+   "star_delta": 36
+  },
+  {
+   "src": "github",
+   "title": "51bodila/awesome-chatgpt-trading",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+   "stars": 1153,
+   "lang": "Python",
+   "created": "2026-12-11",
+   "is_new": false,
+   "star_delta": 15
+  },
+  {
+   "src": "github",
+   "title": "gogoymh/ontology-anything",
+   "url": "https://github.com/gogoymh/ontology-anything",
+   "desc": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+   "stars": 1091,
+   "lang": "Rust",
+   "created": "2026-12-06",
+   "is_new": false,
+   "star_delta": 127
+  },
+  {
+   "src": "github",
+   "title": "DimitriFourny/vibeOS",
+   "url": "https://github.com/DimitriFourny/vibeOS",
+   "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+   "stars": 1054,
+   "lang": "Rust",
+   "created": "2026-12-04",
+   "is_new": false,
+   "star_delta": 8
+  },
+  {
+   "src": "github",
+   "title": "cayden970207/nb3-pixel-character-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+   "stars": 956,
+   "lang": "Python",
+   "created": "2026-12-13",
+   "is_new": false,
+   "star_delta": 79
+  },
+  {
+   "src": "github",
+   "title": "aporiafox/AI-Xue",
+   "url": "https://github.com/aporiafox/AI-Xue",
+   "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst t",
+   "stars": 942,
+   "lang": "Typst",
+   "created": "2026-12-04",
+   "is_new": false,
+   "star_delta": 5
+  },
+  {
+   "src": "github",
+   "title": "anomalyco/baku",
+   "url": "https://github.com/anomalyco/baku",
+   "desc": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+   "stars": 927,
+   "lang": "Rust",
+   "created": "2026-12-08",
+   "is_new": false,
+   "star_delta": 114
+  },
+  {
+   "src": "github",
+   "title": "O2eg/prompt-and-agent-engineering",
+   "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+   "desc": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+   "stars": 867,
+   "lang": "Python",
+   "created": "2026-12-10",
+   "is_new": false,
+   "star_delta": 61
+  },
+  {
+   "src": "github",
+   "title": "Exploit-Garbage/Plumb",
+   "url": "https://github.com/Exploit-Garbage/Plumb",
+   "desc": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+   "stars": 774,
+   "lang": "Python",
+   "created": "2026-12-12",
+   "is_new": false,
+   "star_delta": 42
+  },
+  {
+   "src": "github",
+   "title": "lmdk321321/AI-API-Gateway-Rankings",
+   "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+   "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code",
+   "stars": 732,
+   "lang": "HTML",
+   "created": "2026-12-11",
+   "is_new": false,
+   "star_delta": 66
+  },
+  {
+   "src": "github",
+   "title": "xsser/agx",
+   "url": "https://github.com/xsser/agx",
+   "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+   "stars": 701,
+   "lang": "Python",
+   "created": "2026-12-12",
+   "is_new": false,
+   "star_delta": 26
+  },
+  {
+   "src": "github",
+   "title": "zahT3/china",
+   "url": "https://github.com/zahT3/china",
+   "desc": "全网百万人看过的爆款中国宣传片《China》是如何用 Claude Code 制作的？代码、提示词、工作记录和工作流全部开源，可以用自己的 agent 复刻。How 《China》, a viral film seen by over a million people, was made with Claude Code.",
+   "stars": 611,
+   "lang": "Python",
+   "created": "2026-12-04",
+   "is_new": false,
+   "star_delta": 8
+  },
+  {
+   "src": "github",
+   "title": "Intelfy-Co/virality-skills",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "desc": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+   "stars": 578,
+   "lang": "Python",
+   "created": "2026-12-11",
+   "is_new": false,
+   "star_delta": 23
+  },
+  {
+   "src": "github",
+   "title": "agnogad/ohmyrust",
+   "url": "https://github.com/agnogad/ohmyrust",
+   "desc": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+   "stars": 558,
+   "lang": "Rust",
+   "created": "2026-12-05",
+   "is_new": false,
+   "star_delta": 1
+  },
+  {
+   "src": "github",
+   "title": "flowith-ai/awesome-gpt-6.3-astra",
+   "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "stars": 529,
+   "lang": "JavaScript",
+   "created": "2026-12-12",
+   "is_new": false,
+   "star_delta": 91
+  },
+  {
+   "src": "github",
+   "title": "icodehq/icode-dive",
+   "url": "https://github.com/icodehq/icode-dive",
+   "desc": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, G",
+   "stars": 509,
+   "lang": "Go",
+   "created": "2026-12-15",
+   "is_new": false,
+   "star_delta": 50
+  },
+  {
+   "src": "github",
+   "title": "nexu-io/opendesign-tv",
+   "url": "https://github.com/nexu-io/opendesign-tv",
+   "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+   "stars": 482,
+   "lang": "TypeScript",
+   "created": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "src": "github",
+   "title": "HyunSeob/droidpod",
+   "url": "https://github.com/HyunSeob/droidpod",
+   "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+   "stars": 462,
+   "lang": "Java",
+   "created": "2026-12-10",
+   "is_new": true
+  },
+  {
+   "src": "github",
+   "title": "clipy-recorder/video-to-markdown",
+   "url": "https://github.com/clipy-recorder/video-to-markdown",
+   "desc": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+   "stars": 458,
+   "lang": "Shell",
+   "created": "2026-12-06",
+   "is_new": false,
+   "star_delta": 1
+  },
+  {
+   "src": "github",
+   "title": "bubugx/lumo",
+   "url": "https://github.com/bubugx/lumo",
+   "desc": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+   "stars": 458,
+   "lang": "TypeScript",
+   "created": "2026-12-08",
+   "is_new": true
+  },
+  {
+   "src": "hn",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "desc": "",
+   "points": 704,
+   "comments": 269,
+   "created": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "desc": "",
+   "points": 633,
+   "comments": 324,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "desc": "",
+   "points": 132,
+   "comments": 64,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+   "desc": "",
+   "points": 127,
+   "comments": 105,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+   "desc": "",
+   "points": 114,
+   "comments": 63,
+   "created": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "src": "hn",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "desc": "",
+   "points": 108,
+   "comments": 76,
+   "created": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Browser in the Agent API",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "desc": "",
+   "points": 98,
+   "comments": 58,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "url": "https://news.ycombinator.com/item?id=50891739",
+   "desc": "",
+   "points": 83,
+   "comments": 45,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+   "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+   "desc": "",
+   "points": 62,
+   "comments": 52,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "desc": "",
+   "points": 660,
+   "comments": 460,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Show HN: No Slop UI",
+   "url": "https://no-slop-ui.dev/",
+   "desc": "",
+   "points": 220,
+   "comments": 145,
+   "created": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+   "url": "https://lasergrid.app/?from=rd-hn2",
+   "desc": "",
+   "points": 189,
+   "comments": 113,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "desc": "",
+   "points": 128,
+   "comments": 62,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+   "url": "https://news.ycombinator.com/item?id=50840628",
+   "desc": "",
+   "points": 82,
+   "comments": 50,
+   "created": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "desc": "",
+   "points": 113,
+   "comments": 22,
+   "created": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "src": "hn",
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "desc": "",
+   "points": 2105,
+   "comments": 1023,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "desc": "",
+   "points": 518,
+   "comments": 198,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "desc": "",
+   "points": 232,
+   "comments": 43,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Way faster lossless compression with LLMs",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "desc": "",
+   "points": 192,
+   "comments": 101,
+   "created": "2026-12-16",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "LLM Memory Calculator",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "desc": "",
+   "points": 161,
+   "comments": 30,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "desc": "",
+   "points": 57,
+   "comments": 3,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Show HN: Grad – open-source post-training stack for developers",
+   "url": "https://github.com/gradiated/grad",
+   "desc": "",
+   "points": 229,
+   "comments": 28,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50903238",
+   "desc": "",
+   "points": 43,
+   "comments": 34,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "desc": "",
+   "points": 452,
+   "comments": 297,
+   "created": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "desc": "",
+   "points": 158,
+   "comments": 109,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "desc": "",
+   "points": 622,
+   "comments": 170,
+   "created": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "desc": "",
+   "points": 426,
+   "comments": 329,
+   "created": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "src": "hn",
+   "title": "Pretraining data can play a large role in misalignment",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "desc": "",
+   "points": 251,
+   "comments": 187,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "desc": "",
+   "points": 789,
+   "comments": 220,
+   "created": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "desc": "",
+   "points": 560,
+   "comments": 338,
+   "created": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "src": "hn",
+   "title": "Detecting unreported random number generation in scientific papers",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "desc": "",
+   "points": 530,
+   "comments": 172,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Radius",
+   "url": "https://earendil.com/posts/radius/",
+   "desc": "",
+   "points": 322,
+   "comments": 231,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+   "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+   "desc": "",
+   "points": 294,
+   "comments": 216,
+   "created": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Myths of Maths: The Golden Ratio",
+   "url": "https://plus.maths.org/myths-maths-golden-ratio",
+   "desc": "",
+   "points": 223,
+   "comments": 72,
+   "created": "2026-12-13",
+   "is_new": true
+  },
+  {
+   "src": "hn",
+   "title": "Humans Have Rights. Machines Do Not",
+   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "desc": "",
+   "points": 189,
+   "comments": 194,
+   "created": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "500 papers report randomly generated numbers as data",
+   "url": "https://blacklight.science/posts/papers-report-rng-data/",
+   "desc": "",
+   "points": 184,
+   "comments": 46,
+   "created": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+   "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+   "desc": "",
+   "points": 138,
+   "comments": 37,
+   "created": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "src": "hn",
+   "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+   "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+   "desc": "",
+   "points": 122,
+   "comments": 32,
+   "created": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+   "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+   "desc": "",
+   "points": 100,
+   "comments": 29,
+   "created": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+   "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+   "desc": "",
+   "points": 74,
+   "comments": 50,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Railway Websites: host static sites for free",
+   "url": "https://blog.railway.com/p/railway-websites",
+   "desc": "",
+   "points": 74,
+   "comments": 21,
+   "created": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+   "url": "https://github.com/rafaelfranca/rails-formal",
+   "desc": "",
+   "points": 65,
+   "comments": 20,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+   "url": "https://100toolkit.com/blog/uvb-76/",
+   "desc": "",
+   "points": 63,
+   "comments": 21,
+   "created": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Why birth rates are falling",
+   "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
+   "desc": "",
+   "points": 45,
+   "comments": 241,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "desc": "",
+   "points": 678,
+   "comments": 767,
+   "created": "2026-12-14",
+   "is_new": false
+  },
+  {
+   "src": "hn",
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+   "url": "https://news.ycombinator.com/item?id=50922488",
+   "desc": "",
+   "points": 136,
+   "comments": 225,
+   "created": "2026-12-16",
+   "is_new": true
+  }
+ ]
+}
